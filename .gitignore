@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data / embeddings
+data/*.pkl
+data/*.index
+data/*.faiss
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
